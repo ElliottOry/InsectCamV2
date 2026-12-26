@@ -4,7 +4,7 @@ A wireless camera that weighs 0.927 g with its battery. I designed, etched and a
 
 ![InsectCam on a penny](img/penny.jpg)
 
-*The finished module on a penny. The battery is the round part at the bottom.*
+*The finished module on a penny.*
 
 ![Copper layer of the board](img/copper.png)
 
